@@ -1,3 +1,8 @@
+- Update mod to Minecraft 26.2 (Fabric Loader >=0.20.1, Fabric API 0.161.2+26.2, Cloth Config 26.2.171, Mod Menu 20.0.5).
+- Upgrade Fabric Loom to 1.20.2 and Gradle wrapper to 9.9.0.
+- Update `HudRenderer` to use `client.gui.hud.isHidden()` instead of the removed `client.options.hideGui`.
+- Updated mod version to 1.1.0.
+
 - Introduce HUD transparency setting and UI slider (default 80) in `ModConfig`/`ConfigScreen`.
 - Adjust several option defaults and tooltip text for clarity (e.g., `showBlockId` default set to `false`).
 - Add armor toughness tracking to `TargetInfo` (field, getter, reset, and attribute read) and show toughness in the HUD.

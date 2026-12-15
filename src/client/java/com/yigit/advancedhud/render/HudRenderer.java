@@ -31,7 +31,7 @@ public class HudRenderer implements HudElement {
         ensureItemStacks();
         float tickDelta = deltaTracker.getGameTimeDeltaPartialTick(true);
         Minecraft client = Minecraft.getInstance();
-        if (client == null || client.options.hideGui || !ModConfig.get().enabled) return;
+        if (client == null || client.gui.hud.isHidden() || !ModConfig.get().enabled) return;
 
         targetInfo.update(client);
         if (!targetInfo.hasTarget()) return;
